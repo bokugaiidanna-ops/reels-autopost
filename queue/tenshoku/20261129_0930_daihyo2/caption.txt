@@ -1,0 +1,25 @@
+【速報】AI日本代表に激震。
+
+▼ NotebookLM → Gemini Notebook に改名
+・2026年7月、Googleが発表
+・中身は同じ。入れた資料をもとに答えてくれる「資料係」
+・Geminiアプリの中からもノートを作ったり見たりでき、同期される
+
+▼ 新メンバー：Gemini
+・無料プランでも Deep Research が使える（回数に上限あり）
+・調べものを、まとめたレポートにしてくれる
+
+資料はGemini Notebook、調べものはGemini。
+前回の4人（ChatGPT・Kling・ElevenLabs・Claude）と組み合わせると、ひとりでも回せます。
+
+※キャラクターはイメージです
+※使える機能や上限はプランによって違います
+出典：Google「NotebookLM is now Gemini Notebook」（2026年7月）／Google「Gemini のプラン」
+
+🔖 保存して、あとで見返す
+👉 フォローすると、在宅で稼ぐしくみがわかります
+
+🎁プレゼント
+コメントに「副業」と書いてくれた人に、副業のしくみまとめをDMでお送りします（LINEで受け取れます）
+
+#Gemini #GeminiNotebook #NotebookLM #Google #AI活用 #生成AI #在宅ワーク #副業
