@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 VER = 'v23.0'
 HOSTS = ['https://graph.facebook.com/' + VER, 'https://graph.instagram.com/' + VER]
 ACC = {'okane': 'OKANE', 'tenshoku': 'TENSHOKU', 'toushi': 'TOUSHI', 'seiseiai': 'SEISEIAI'}
-METRICS = ['views', 'reach', 'saved', 'shares', 'likes', 'comments', 'total_interactions', 'ig_reels_avg_watch_time', 'ig_reels_video_view_total_time']
+METRICS = os.environ['METRICS'].split(',') if os.environ.get('METRICS') else ['views', 'reach', 'saved', 'shares', 'likes', 'comments', 'total_interactions', 'ig_reels_avg_watch_time', 'ig_reels_video_view_total_time']
 
 def get(path):
     errs = []
@@ -22,6 +22,7 @@ for acct, sfx in ACC.items():
     rows = []
     for f in sorted(glob.glob(f'posted/{acct}/*/result.json')):
         name = f.split('/')[-2]; mid = json.load(open(f)).get('media_id')
+        if os.environ.get('SINCE') and name[:8] < os.environ['SINCE']: continue
         if not mid: continue
         row = {'item': name, 'media_id': mid}
         try:

@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
     inputs:
       accounts: {description: 'okane,tenshoku など', default: 'okane'}
+      since: {description: 'YYYYMMDD 以降の投稿だけ', default: ''}
+      metrics: {description: 'views,reach など（空なら全部）', default: ''}
 permissions:
   contents: write
 concurrency: publish
@@ -17,6 +19,8 @@ jobs:
       - run: python scripts/insights.py
         env:
           ACCOUNTS: ${{ inputs.accounts }}
+          SINCE: ${{ inputs.since }}
+          METRICS: ${{ inputs.metrics }}
           IG_TOKEN_OKANE: ${{ secrets.IG_TOKEN_OKANE }}
           IG_TOKEN_TENSHOKU: ${{ secrets.IG_TOKEN_TENSHOKU }}
           IG_TOKEN_TOUSHI: ${{ secrets.IG_TOKEN_TOUSHI }}
