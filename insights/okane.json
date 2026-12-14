@@ -1,206 +1,6 @@
 {
- "fetched_at": "2026-12-13T00:52:46.649509+00:00",
+ "fetched_at": "2026-12-14T23:29:21.531394+00:00",
  "rows": [
-  {
-   "item": "20261209_1210_costcovs_A",
-   "media_id": "17896933026447561",
-   "id": "17896933026447561",
-   "comments_count": 4,
-   "like_count": 37,
-   "permalink": "https://www.instagram.com/reel/DgtmcMPxGC2/",
-   "timestamp": "2026-12-09T03:21:35+0000",
-   "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASoYW5eKVWGXMLMc8GsrrCE\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A63fej8jeZxEjavc2ewe6nC\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALnWHkxfkg7RCdNlHZVipiZ\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AhgAC68q4Au468_Og415wrE\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AS3SXyaPdogLqObNhl26Bci\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A8L5LsuBUGpyPgoco_wcxX5\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUSLtCVf8WvZlZSjIdKS03r\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AcitN5Qwnirl1UZQ-ro5sze\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfvTz4sreRRIeL-XQXQNhcO\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AhcXzUFjtanErb10hn1WfBh\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ACQzdptepFjPTcvaaDIiqyA\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AVSXF-xf3FPy9lZEfiDkjHD\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AAzzK04mEWbmEywQ4s1nYn8\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AsWdW05-y9s-f4v9-dUYcy3\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AcIM1sYf-sFPmClTJf3vktn\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ABWwSrSLAnsiz1Sqx89vpdn\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AV8HwWi0o1q3c3Uw-BMVZtF\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ALeWqCe-VRfSi__cOr-a0U7\"}}"
-   }
-  },
-  {
-   "item": "20261209_1810_aisave_A",
-   "media_id": "18186226321431831",
-   "id": "18186226321431831",
-   "comments_count": 0,
-   "like_count": 0,
-   "permalink": "https://www.instagram.com/reel/DguPpSHONme/",
-   "timestamp": "2026-12-09T09:21:44+0000",
-   "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABFxHB2GqFTPMGz739c9cN1\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ADmpqTx9QuhmY5v9orC_Bwg\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbLEPjwHWnFMUBTcPuJVweB\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A_5Y-Abl0e3WcE818KMpcmk\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHfl3zWEGasrTw4Mwkd5Z7y\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A99tj4sUUm2x4yjbzMIoQ6g\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJEUY26A1xqf_RLuNwdVWqY\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AxaV5P_GQRCqSYvh46a4kXd\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfqfzmsSZKX1COdNqFTWiEe\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A0KYnDVazJp4303sbDhlNmE\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AD-ulUMrHKlBW6MDOyB9vLe\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A2cEqHuUiKhZtGBn3AHpxJg\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0K4EE0c13bEQ9hJAgeVGXx\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A4b-bbAP_uMnbgFu4EMQgFI\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2auom4fNWPshUkFwm1Wdhl\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Ajf7iZlJ_gjQ8JRpegBasiw\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AvY0ZX7adYne8ZydcZqNsKx\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A-ucm633Btn1KXb9mKY3dxJ\"}}"
-   }
-  },
-  {
-   "item": "20261209_2210_threadssim_A",
-   "media_id": "18105530294379971",
-   "id": "18105530294379971",
-   "comments_count": 21,
-   "like_count": 5,
-   "permalink": "https://www.instagram.com/reel/DgurHyvqMxA/",
-   "timestamp": "2026-12-09T13:21:45+0000",
-   "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AjIUtWBgV1_BCb1x_dh7rvO\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A4Ugr7xWrA_ZJfmLBw4v4S5\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AK_CJYhTHJw078i1dhVK3jn\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AvJBdjoRSAsgVNrqAqcvPY0\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtyRsttmtKRimyLZmigx6ki\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AfgklAf7D1Uf1GXUnVlJOVL\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AN23ui_tW24pqMydOGQvMLI\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A4_nx0cgqMsvVi3YstuuRX9\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATmSv88Q4EdKJB14vdCIObV\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AudwThgz6UJrAE1QCErD4_P\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFcEjyQERz1QL5EtUbnRfXS\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Aqsi-JMB3kUmNJypZYqV5aI\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6jT_oK8PuDtgMlo-Qy-8CB\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"At8IzUUOTzUaa0xCccTFHzN\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALJKptolUl-setb6lNz2nnz\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A6L4iAm-lRRG7lsTqJXkqrd\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AItFkLv7wHTvBWcC272mJTS\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AKsK2byH1B2MAgoB9vhcnLY\"}}"
-   }
-  },
-  {
-   "item": "20261210_1230_fukugyomoretsu_A",
-   "media_id": "17893686615620305",
-   "id": "17893686615620305",
-   "comments_count": 31,
-   "like_count": 67,
-   "permalink": "https://www.instagram.com/reel/DgwNgZUB-5K/",
-   "timestamp": "2026-12-10T03:41:46+0000",
-   "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aj5YGr_W5Ift-h1vOIAiedW\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AhujOw_SMpEGklFhKt9ykIY\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AoePPzAlD3DQTe5MCRv_xDD\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AJrqVlmoibpq3MTLEL-YhVx\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5eXaDxkQHvePz_XWNV9fOd\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Anj57nOd2fEKCtsSMcXhVLH\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgkjS2oc5ZOEV3s7yBEwqRz\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AZ43-NooxjQjtZaLQrHIdkN\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APjhiXNt3RaXRx8CEkdz6fg\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AiTmr7Px974bPz-DYCkdcYu\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnED-KTaubos9kKKHfJwDHm\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AwEIZdra-nnWZJqVfQwlZaI\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AcF2SEMI6G9TWIiXxvb-y-g\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AM2nVd_sMqpc6vAqUfxIJZW\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ABg13nN_hRzDK4b6Oszg-JO\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AWz8zU2CoMUL2YjkEarHod3\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEVUXClMONW2pPr3yAsrCUZ\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ASJ8LvOlbkRplSBWQZvRLA4\"}}"
-   }
-  },
-  {
-   "item": "20261210_1800_rakutenaffi_A",
-   "media_id": "17929807497205879",
-   "id": "17929807497205879",
-   "comments_count": 0,
-   "like_count": 5,
-   "permalink": "https://www.instagram.com/reel/DgwzWzDhC8q/",
-   "timestamp": "2026-12-10T09:12:03+0000",
-   "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsvwHhXU2yHJAq8OR0CpDjM\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AAFiBOU7HS5Jo2y5gSABxz3\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AfkfZyWKRXm2xUIHzyUreUd\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AUBGd0OaPlJpuQpsQdIk1Om\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALQzZ0TXuBWOQEru0l_TQVp\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AONnBcoTq1614KFEV1oPJ0a\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AM1Wtvj3sRBW7rzNS81Pc1o\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AW2qhSzBr336wivZ6_mCOwc\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnRO8U_cooGO3LbEOjWgWCX\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A1Ie5jcRnWoFid5GAbKUcIj\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ar2bPbrq4Q-psnLWcxf1YNC\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AsttMknahTOlGeCGmfQ-GgP\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsZgtF5c37YXv1MwFtmoPBX\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Ar5vBfy_oO2l3179G3-vBgl\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AuuT3P56fEkJVuIeT39Rzx7\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AhXhliLss3SuN2i8d5XLM1z\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQAc7L3i_WorZZfexD5QIFM\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AnWp9e5nYD_0v0-N0PIVqmo\"}}"
-   }
-  },
-  {
-   "item": "20261210_2100_rakutenclaude_A",
-   "media_id": "17957553966316743",
-   "id": "17957553966316743",
-   "comments_count": 0,
-   "like_count": 1,
-   "permalink": "https://www.instagram.com/reel/DgxH7fIKkoK/",
-   "timestamp": "2026-12-10T12:11:55+0000",
-   "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApRb3T4fRuNXYLDYK89-9Lv\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"APr53wODf_wzAGeui9-tS_L\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ar7_9BnecDOrxBjrrCIqq34\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AFG_1oDG4-66Wczs9FwOMEv\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A47nfwz0grHcoq137tnBzEB\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AjdIz8HJJOFybFDCP0uVz-F\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQPQ41naJUTTKCBtVbwxaVp\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AJLinowTkKuKnpaPlBgHaRG\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZL1ZVuIZtmOlGw7xB0RFgw\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AkmaestDnGiLt54CGotB6RJ\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8_M8CQhlTUhfDW-oeOj0O5\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AnHzmLKQMx7MWVGkdT6R0Rl\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkNeBM4Z-I97quUZPnNAEtw\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AMk_IZ2LzctuLXzzXSar5m1\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AaM2m9Li342hDH1NositiMt\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AmdG7kUm4wFBnTbZrUrJMyz\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Avgbjh2b4eb2cd4dissyqE3\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AfyZ9TbJsHexRs8GbQnwDBu\"}}"
-   }
-  },
-  {
-   "item": "20261211_1230_threadsmama_A",
-   "media_id": "17982189585132149",
-   "id": "17982189585132149",
-   "comments_count": 0,
-   "like_count": 2,
-   "permalink": "https://www.instagram.com/reel/DgyyZBGhrao/",
-   "timestamp": "2026-12-11T03:42:04+0000",
-   "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATN5vNL43zsQQ9UBNSrSnkv\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ABfHYK0TfYwhzO5fOwsvTv9\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFOkJkE5dR4PnPu6ihQYMV2\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ARkDMkP18ZQ-Rz5PJc9j-i8\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2sqRp9mi9aAJz8X3cnDpry\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AsRWmuWjlrft0004hL5mEcm\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4Tj9FZCqTUhRODVfkuZJ7g\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A3JgKZnMkmRx5R5MdcjUtFw\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1ttftCx4bWPvsXJzqlnRGs\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AC8cn9pTruLBi3Z73xmnN1A\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFwfrxjJ5qo6-1bn4BfBm5e\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Aq4mj4XDM0NQ8y0wdiWgJ65\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Axm0TBXaDfbaO4SjE-a6wXC\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ApJiJp7FYE6-RbK40vlRYsT\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Am0L3gzJg6ReCw6TmiFBiN2\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AHepO3deMUc-FWZRnawE5Ms\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGeHXBvySApXbr_RzhHHf-p\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A-Vra5KVei1vk3B-G4k9q6K\"}}"
-   }
-  },
-  {
-   "item": "20261211_1500_gptgoman_A",
-   "media_id": "18094301915312832",
-   "id": "18094301915312832",
-   "comments_count": 0,
-   "like_count": 2,
-   "permalink": "https://www.instagram.com/reel/DgzDeRdiRGH/",
-   "timestamp": "2026-12-11T06:11:29+0000",
-   "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aq2D-VAcLqmNqQ4bhI5dnFF\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A-NzgrTVYauG12Fb46nLnuW\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgZFI1IY6rsultQ442Pzccj\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A0QWRZhP9lt1Jw9_AfuHqh-\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmEq5sAbxf8DbkJCIffCvdN\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AmnQixGAD7auL70zKJTQtxu\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQT7XERlmD_Y-IU7hdtClGd\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ATArDh9lnkS4GMpL3qhWgPi\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZiseenYLEeWggzeXiuoqXB\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AoHEU3LzEJKrMs-a-rq30cS\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Atfag_-IuyabUvbTHWkVtXE\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Au6ZAueMn5SCEnTAhkNLuFv\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AkE12AdQu2CtiKhdMbkkKqY\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A3zrXgV10ZR2Q3dX78o1wsZ\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2gDJpQi_5GvvjYSGkZCrNe\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ACeWHWwQIx-7UEZrZ5OsXBp\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8NYnJb9gwOAtQlbNSbNHXP\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AzuD-8dqAkJAsQyCYAsB3Zt\"}}"
-   }
-  },
-  {
-   "item": "20261211_1800_threadsbaito_A",
-   "media_id": "18187317607391049",
-   "id": "18187317607391049",
-   "comments_count": 0,
-   "like_count": 2,
-   "permalink": "https://www.instagram.com/reel/DgzYGhdzb0L/",
-   "timestamp": "2026-12-11T09:11:42+0000",
-   "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIoKQnYMtbFTGVKwknmOCal\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AKq1HWy1kwtJAxdEWc_KNjG\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXm7Jrk-5YkA7UvRYZ1r5hZ\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AfnsOrxwwX1TYK3gY7W6z01\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEBfR_JMAti79CdwbhMIye_\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ADJDsm9Ydzv1LMVI766GC_1\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A06XQleREo_BNj4JMpWCW7T\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AjkDtn_rOA-hvHhvKRMy5xE\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0UoG5xWTkuXXTq2P7VbSTP\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A1ygmHJ2eeumToLdJ_NrBOJ\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6IiD9H6dvSNkY7A_p-wG0o\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AkE_S2Lyw_VWC1fiJ3soKq_\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AeRkKUyI8W_5PJKEHBfvUcR\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Aj-84vnfK1_9kAJehyN37dR\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmM2e2GuNilNEdIhPnPEUYa\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AH2Rfvjympke0e4OJOTrH6h\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALINgCG7LzQIfPQl5gk1UON\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AjiPtYTbyYeb-XnJjLfhWb8\"}}"
-   }
-  },
-  {
-   "item": "20261211_2100_urasettei_A",
-   "media_id": "18081160037777034",
-   "id": "18081160037777034",
-   "comments_count": 0,
-   "like_count": 2,
-   "permalink": "https://www.instagram.com/reel/Dgzsxzth0nM/",
-   "timestamp": "2026-12-11T12:12:19+0000",
-   "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AeIuS6Xz_KNK81usvz2RvaE\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A5WR7T0q5bJTS0Z18CpOyDc\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALYUFVUdfzsut0Ir-DBoOQw\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"APzML0aZBoE3Kl5BljXhADn\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEXj0Az0ZBd0dHPU9O0VRtL\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A37635ENr0dCsU_wHJRwYBE\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ANuAk3EmXa0DGZPtRTLE5lz\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AwiFd9hyrR5Z86kfcfNkxyP\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9t3pEOQrxPSeTMMqPdZgRu\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ALWBOD8a-MId3XCxsReP0OJ\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AnaiGJUPjqMCefDk7LszR03\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Au56eXf4wx90usQPvpRwZSZ\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AUN7aYrcgdLZXd7NzuaoRth\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AwayfR-zip6OW9ON0t8MMil\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEUo8-7YXr3enPsqmJFpASP\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AAhnjGMWBgFfrAZlK1G_hc1\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJ5Tjxd83WEA5avWTs_fkVY\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AAuC0qQAI-u-BC1sxKt6wdt\"}}"
-   }
-  },
   {
    "item": "20261212_1230_kyuryobi_A",
    "media_id": "17971318506219059",
@@ -210,15 +10,7 @@
    "permalink": "https://www.instagram.com/reel/Dg1XVnBt40v/",
    "timestamp": "2026-12-12T03:43:29+0000",
    "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AReJNHjEcNq2k6-NSr1UMBc\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Aww3kUzXq8aFGmIMeTc4Hec\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKZl1yBhD-TLqWqdGX_m1D9\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A-xXnstyJhDmy4yYtIsdbd3\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHXY1hrcL-ORCECGBnSexS8\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ADuMAJP--6PeV1ldVfHKxur\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7KuxxH795RGf1qCTP5YXEw\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Ae_qTOr3XvTU1Ej63nRa7io\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQDPbpWPY0HLeRbkLVV1jdO\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AtXXb8WgNcrFVXlHUk_GT6R\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AYhJk57IhKGYVG4047fiJ7K\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AqgOJ0I3W2_gcULG8wWGYi7\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxY407La1R5gT3Gw4DmKgHz\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AG6pJGwe0FrrwMO5zZ11LUx\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AvQesIov8P1UrbJwONW_7nj\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AP9rQuLL5sVub7E7NoBs5Qa\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aat9_uOyzG8iMFHTzxuuGIK\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AOzJ5Y9kVrrY7faruE09516\"}}"
+    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZhoqgrqyvHB8rcFkonwy5w\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AU7nTBttwBky11NWr0ztOPp\"}}"
    }
   },
   {
@@ -230,35 +22,19 @@
    "permalink": "https://www.instagram.com/reel/Dg1ymCUz_F1/",
    "timestamp": "2026-12-12T07:41:50+0000",
    "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AdOAi6VLPbgttCqS2Tv6ONz\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AiEDZMFb_xO_6h20pG8kjbl\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0sN5xRe40PWe6xz9YLqnlX\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AbvprUAFZBhvRuKFWhnSTjh\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHpiBGZWMc4FItOiPs-Okrf\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Aio5Yml1nnNOdjeUWismbHb\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2ZH-C7ETE62HmCEdu4R4b-\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A7qil763NWrdkxBBNd1JsSf\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGzmz88JRxh6ckwzSHF7l8Z\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AXGwMNFaeTfLEjPtqwWlfcy\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7t1TkgxNjGJZVkv0gpTJ8t\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Amk_S3n4k_8Sc1Xh_8ai7SP\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKRvdsKUJ8q_wwNN8W9hW5s\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AbcJbKyxL1BX6jwxoa_SlZD\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQ64V-lsAGaqic8yxIyano5\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A9HiVbsSZV2Iday8mnHN848\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0h157hNFHuv5PbxllKW9u4\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AbRgiSU1CItIPn9XB5h9dB_\"}}"
+    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1Qc7-mdjtjQH7mzja0eOFu\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Ais2eS5RwsdoGY9qFOON5CF\"}}"
    }
   },
   {
    "item": "20261212_2000_furusatoshime_A",
    "media_id": "18420610498092472",
    "id": "18420610498092472",
-   "comments_count": 4,
-   "like_count": 16,
+   "comments_count": 6,
+   "like_count": 52,
    "permalink": "https://www.instagram.com/reel/Dg2KqxvzT2v/",
    "timestamp": "2026-12-12T11:11:59+0000",
    "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AdzXCZciBRYxTtaRvtQhbY8\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Ai0QMOqrxVzIoVx5h7eIgoX\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ANgjCwo_8x172J8xAeUp1ek\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AS-rd4y0E5alddO9WKOWtPP\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AL4taf1megEmKknVNqi7IRZ\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AgQ5-4VvkhZeEEcr3YM6Yw_\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AARQuKMUN3HUcXZWEwoYwAg\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AsW5lOo3e4FuKrT6-ScD8vJ\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHhrS4FxBWDts0Lf3cytw75\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AQr28aJE9JJ8k8XkT5YjUBR\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgKtHuJzUsqf4HwUysfwYZ3\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AqAs4Zg2YL1TIfsAJ8xEC2F\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AqUTnQcwKuLDaOYOyI-mtaa\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A5cW01xArgveWv0Xf472_zN\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4nL2l9qoiTUdhKlokSZp_g\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A1EXTEWAC6YTzwD_sJ2Defq\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AzYceqZ8EG7buPK1DcyWPgb\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AfeC3_jhzopMSOEyK-CW_X1\"}}"
+    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1LZaEW9FxOcJ_TUwEFf5F9\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Ar96LyY-gkZdKVD_W0zbUT2\"}}"
    }
   },
   {
@@ -270,15 +46,91 @@
    "permalink": "https://www.instagram.com/reel/Dg2YZlvIxuH/",
    "timestamp": "2026-12-12T13:12:04+0000",
    "err": {
-    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7eZeuZSIBOwiM9jodwBOuc\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ARExXEM3ND9-4ynn1DHNvVM\"}}",
-    "reach": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ASaK2etuDCszzDgjISgBnfe\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AK-pURtwxe2eSMJB_XMoRoc\"}}",
-    "saved": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHIP5H1RfaNXFq4dO-qv6by\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AanFn13tN0QX25GjDhqO-NU\"}}",
-    "shares": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AO85Z6bSa1-E15toLXHASsN\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AwwHIB7BhaKZiFv0J7LKdW9\"}}",
-    "likes": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFHEuG4xKlJ3S9OMw6C11s1\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AVJMYkwWOioWi0hrYrBThlx\"}}",
-    "comments": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQa9RH-ai7Y0R8O0mVugPXj\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AkvS1wDj4jiaie91ZQ4V-Lq\"}}",
-    "total_interactions": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AaADvrFZD7xbGIHlQuIvm3P\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A5whsdNjo0hFU8iz79v7PLz\"}}",
-    "ig_reels_avg_watch_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A0vO1kRaAf5FSe9rU05TPI0\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"APHQnlC-1CJTIQP2UNgTbt0\"}}",
-    "ig_reels_video_view_total_time": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALC_71xtlnjz-tDCqReN39e\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"Axy0OAQMTx5-UGLT0rA179a\"}}"
+    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AAdNRN9KAkvJ9VW-nppqBsZ\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ALQwdL4nQpIx27_I4BtseQw\"}}"
+   }
+  },
+  {
+   "item": "20261213_1230_gakureki_A",
+   "media_id": "18128713181316102",
+   "id": "18128713181316102",
+   "comments_count": 0,
+   "like_count": 9,
+   "permalink": "https://www.instagram.com/reel/Dg377K7h13a/",
+   "timestamp": "2026-12-13T03:41:41+0000",
+   "err": {
+    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGrl1vMvqgkoH9bh48Qu-dY\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AB7cNScgr-QEbYGvw3xSbpi\"}}"
+   }
+  },
+  {
+   "item": "20261213_1630_kuruma_A",
+   "media_id": "17879713527594715",
+   "id": "17879713527594715",
+   "comments_count": 0,
+   "like_count": 11,
+   "permalink": "https://www.instagram.com/reel/Dg4XadOBhuS/",
+   "timestamp": "2026-12-13T07:41:55+0000",
+   "err": {
+    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_v2xJduZ3LOt2VdBC7z6UK\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ABGs52u30SCD19lR8BUTGnQ\"}}"
+   }
+  },
+  {
+   "item": "20261213_2030_yonpercent_A",
+   "media_id": "18021823544977630",
+   "id": "18021823544977630",
+   "comments_count": 0,
+   "like_count": 9,
+   "permalink": "https://www.instagram.com/reel/Dg4y1y7h6vS/",
+   "timestamp": "2026-12-13T11:41:45+0000",
+   "err": {
+    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEqseuv-xHIJj-BMOEsm3iK\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A1TLPhvbxvh5wcvvFltnCKr\"}}"
+   }
+  },
+  {
+   "item": "20261214_1230_furu28_A",
+   "media_id": "18212166655332115",
+   "id": "18212166655332115",
+   "comments_count": 0,
+   "like_count": 3,
+   "permalink": "https://www.instagram.com/reel/Dg6gut8hnJZ/",
+   "timestamp": "2026-12-14T03:41:58+0000",
+   "err": {
+    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_aYRyPA0JniWPp7h-CCImj\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"A0ZzJvCUJVT2d5KwbZP0DV_\"}}"
+   }
+  },
+  {
+   "item": "20261214_1630_furu700_A",
+   "media_id": "18114443726212382",
+   "id": "18114443726212382",
+   "comments_count": 0,
+   "like_count": 5,
+   "permalink": "https://www.instagram.com/reel/Dg68V2oq1Wb/",
+   "timestamp": "2026-12-14T07:43:10+0000",
+   "err": {
+    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AraxPvAOzY5CnLAMUVKwbZ7\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"ANgmPTa4fb4gytywQ_x6J2k\"}}"
+   }
+  },
+  {
+   "item": "20261214_1830_furu400_A",
+   "media_id": "18049620707836281",
+   "id": "18049620707836281",
+   "comments_count": 0,
+   "like_count": 4,
+   "permalink": "https://www.instagram.com/reel/Dg7Jso7PkXg/",
+   "timestamp": "2026-12-14T09:39:47+0000",
+   "err": {
+    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbJzB0ccMweRIWHVvDir5Lu\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AvWJbgRQgCLtUdLH4T56soc\"}}"
+   }
+  },
+  {
+   "item": "20261214_2030_furushime_A",
+   "media_id": "18119727596151233",
+   "id": "18119727596151233",
+   "comments_count": 0,
+   "like_count": 1,
+   "permalink": "https://www.instagram.com/reel/Dg7Xo6vTiDd/",
+   "timestamp": "2026-12-14T11:41:47+0000",
+   "err": {
+    "views": "graph.facebook.com 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AzP0kUGqfhUDzPO9mMREcDR\"}} || graph.instagram.com 400 {\"error\":{\"message\":\"Invalid OAuth access token - Cannot parse access token\",\"type\":\"OAuthException\",\"code\":190,\"fbtrace_id\":\"AYcaV7PDDIVabDo3lEQC9dQ\"}}"
    }
   }
  ]
