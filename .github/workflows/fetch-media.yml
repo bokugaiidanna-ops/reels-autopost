@@ -1,0 +1,23 @@
+name: fetch-media
+on:
+  workflow_dispatch:
+    inputs:
+      codes: {description: 'ショートコードをカンマ区切り', required: true}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python scripts/fetch_media.py
+        env:
+          CODES: ${{ inputs.codes }}
+          IG_TOKEN_OKANE: ${{ secrets.IG_TOKEN_OKANE }}
+      - run: |
+          git config user.name "autopost-bot"
+          git config user.email "autopost-bot@users.noreply.github.com"
+          git add ref && git commit -m "ref media" && git pull --rebase && git push || true
